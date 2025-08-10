@@ -5,7 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.ComponentScan;
 
 @SpringBootApplication
-@ComponentScan("study.hellomessagequeue.step5")
+@ComponentScan("study.hellomessagequeue.step6")
 public class HelloMessageQueueApplication {
 
     public static void main(String[] args) {
