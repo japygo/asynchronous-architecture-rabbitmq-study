@@ -7,9 +7,9 @@ import org.springframework.context.annotation.ComponentScan;
 import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 
 @SpringBootApplication
-@ComponentScan("study.hellomessagequeue.step10")
-@EnableJpaRepositories("study.hellomessagequeue.step10")
-@EntityScan("study.hellomessagequeue.step10")
+@ComponentScan("study.hellomessagequeue.step11")
+@EnableJpaRepositories("study.hellomessagequeue.step11")
+@EntityScan("study.hellomessagequeue.step11")
 public class HelloMessageQueueApplication {
 
     public static void main(String[] args) {

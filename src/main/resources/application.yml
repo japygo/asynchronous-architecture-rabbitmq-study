@@ -34,3 +34,6 @@ spring:
       path: /h2-console
 server:
   port: 8080
+slack:
+  api-token: # 여기에 api token 입력
+  channel-id: # 여기에 channel id 입력
